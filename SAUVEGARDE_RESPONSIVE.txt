@@ -1,0 +1,84 @@
+================================================================================
+SAUVEGARDE - AMÉLIORATION DU RESPONSIVE DESIGN
+Baye darou creative - Projet Web
+Date: 2025
+================================================================================
+
+DESCRIPTION DU PROJET:
+Site web pour Baye darou creative - Agence spécialisée dans la création visuelle,
+le design graphique et la communication numérique à Dakar, Sénégal.
+
+PROBLÈME IDENTIFIÉ:
+Le site n'était pas responsive sur les appareils mobiles et tablettes.
+Les problèmes principaux étaient :
+- Pas de menu hamburger pour mobile
+- Navigation toujours visible et encombrante sur petits écrans
+- Padding et marges trop importants sur mobile
+- Tailles de police non adaptées aux petits écrans
+- Layout du header non optimisé pour mobile
+
+MODIFICATIONS APPORTÉES:
+
+1. MENU HAMBURGER (Tous les fichiers HTML)
+   - Ajout d'un bouton menu hamburger dans tous les fichiers HTML
+   - Bouton visible uniquement sur mobile (max-width: 768px)
+   - Navigation masquée par défaut sur mobile, affichée au clic
+   - Fermeture automatique lors du clic sur un lien
+
+2. AMÉLIORATION CSS (style.css)
+   - Ajout des styles pour le menu hamburger (.menu-toggle)
+   - Navigation en position absolue sur mobile pour un meilleur affichage
+   - Animation fluide pour l'ouverture/fermeture du menu
+   - Réduction des paddings et marges sur mobile
+   - Ajustement des tailles de police pour mobile (480px et 768px)
+   - Optimisation des grilles pour passer en colonne unique sur mobile
+   - Amélioration de l'espacement des sections sur petits écrans
+
+3. JAVASCRIPT (chatbot.js)
+   - Ajout de la fonctionnalité du menu hamburger
+   - Gestion de l'ouverture/fermeture du menu
+   - Fermeture automatique lors du clic sur un lien
+   - Fermeture lors du clic en dehors du menu
+   - Gestion de l'attribut aria-expanded pour l'accessibilité
+
+FICHIERS MODIFIÉS:
+- index.html
+- apropos.html
+- services.html
+- partenaires.html
+- galerie.html
+- contact.html
+- login.html
+- register.html
+- style.css
+- chatbot.js
+
+BREAKPOINTS RESPONSIVE:
+- Desktop: > 768px (affichage normal)
+- Tablette: ≤ 768px (menu hamburger activé)
+- Mobile: ≤ 480px (optimisations supplémentaires)
+
+FONCTIONNALITÉS AJOUTÉES:
+✓ Menu hamburger fonctionnel
+✓ Navigation adaptative
+✓ Layout responsive pour toutes les sections
+✓ Typographie adaptée aux petits écrans
+✓ Espacement optimisé pour mobile
+✓ Accessibilité améliorée (aria-expanded)
+
+TEST RECOMMANDÉ:
+1. Tester sur différents navigateurs (Chrome, Firefox, Edge)
+2. Tester sur différentes tailles d'écran (mobile, tablette, desktop)
+3. Vérifier l'ouverture/fermeture du menu hamburger
+4. Vérifier que tous les liens fonctionnent correctement
+5. Tester le chatbot sur mobile
+
+NOTES:
+- Le menu hamburger utilise des transitions CSS pour une animation fluide
+- La navigation se ferme automatiquement après clic sur un lien pour améliorer l'UX
+- Tous les styles sont optimisés pour les performances
+
+================================================================================
+FIN DE LA SAUVEGARDE
+================================================================================
+
